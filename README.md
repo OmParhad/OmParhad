@@ -20,7 +20,7 @@
 </p>
 
 <a href="@Heyomparhad" target="_blank">
-    <img src="https://img.shields.io/badge/X-0077B5?style=for-the-badge&logo=X&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/X-0077B5?style=for-the-badge&logo=X&logoColor=white" alt="X" />
   </a>
 </p>
 

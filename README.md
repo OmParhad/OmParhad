@@ -1,68 +1,82 @@
-<h1 align="center">Hi there, I'm Om 👋</h1>
-<h3 align="center">B.Sc. AI & Data Science Student @ IIT Jodhpur</h3>
+# Hi there, I'm Om 👋
 
-<p align="center">
-  <a href="https://omparhad.code.blog/" target="_blank">
-    <img src="https://img.shields.io/badge/Website-omparhad.code.blog-blue?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" />
-  </a>
-  <a href="https://omparhad.github.io/" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub.io-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub.io" />
-  </a>
-  <a href="mailto:omparhad@proton.me">
-    <img src="https://img.shields.io/badge/ProtonMail-omparhad%40proton.me-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://peerlist.io/omparhad" target="_blank">
-    <img src="https://img.shields.io/badge/Peerlist-00AA45?style=for-the-badge&logo=peerlist&logoColor=white" alt="Peerlist" />
-  </a>
-  <a href="https://linkedin.com/in/omparhad" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+### B.E. Student | Applied AI & Data Science @ IIT Jodhpur
 
-<a href="@Heyomparhad" target="_blank">
-    <img src="https://img.shields.io/badge/X-0077B5?style=for-the-badge&logo=X&logoColor=white" alt="X" />
-  </a>
-</p>
+[![Portfolio](https://img.shields.io/badge/WEBSITE-omparhad.github.io-lightgrey?style=flat-square)](https://omparhad.github.io/)
+[![Blog](https://img.shields.io/badge/OMPARHAD.CODE.BLOG-blue?style=flat-square)](https://omparhad.code.blog/)
+[![GitHub](https://img.shields.io/badge/GITHUB-OmParhad-black?style=flat-square&logo=github)](https://github.com/OmParhad)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-OmParhad-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/omparhad/)
+[![Peerlist](https://img.shields.io/badge/PEERLIST-OmParhad-00AA6C?style=flat-square)](https://peerlist.io/omparhad)
+[![X](https://img.shields.io/badge/X-@HeyOmParhad-black?style=flat-square&logo=x)](https://x.com/HeyOmParhad)
+[![Mastodon](https://img.shields.io/badge/MASTODON-@omparhad-6364FF?style=flat-square&logo=mastodon)](https://mastodon.social/@omparhad)
+[![Email](https://img.shields.io/badge/EMAIL-ProtonMail-6D4AFF?style=flat-square&logo=protonmail)](mailto:omparhad@proton.me)
 
 ---
 
-###  About Me
-My name is Om, and I'm currently pursuing a B.Sc. in AI & Data Science at IIT Jodhpur. I’m interested in building practical technology, documenting knowledge, and exploring the intersection of web and AI.
+### About Me
 
--  I’m currently learning **SQL, Full-Stack Development, and Machine Learning.**
--  I’m looking to collaborate on **Web & Software projects, Technical Writing, and Research-oriented projects.**
--  Ask me about **AI, Data Science, or Web Dev.**
+I'm Om, an engineering student pursuing a B.E. alongside Applied AI and Data Science at IIT Jodhpur. I'm interested in building practical technology, exploring machine learning, and understanding how intelligent systems work.
+
+- Currently exploring Machine Learning, Deep Learning, and Small Language Models (SLMs).
+- Building projects across AI, Full-Stack Development, and Web Technologies.
+- Interested in open-source software, technical writing, and research.
+- Always curious about the intersection of AI, software, and the internet.
 
 ---
 
-### 🛠️ Tech Stack & Skills
+###  Tech Stack & Skills
 
-**Languages & Databases:**
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![SQL](https://img.shields.io/badge/sql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+**Programming Languages:**
+
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge-JAVASCRIPT-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
 **Frameworks & Libraries:**
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+
+![React](https://img.shields.io/badge/REACT-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/TAILWIND_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Node.js](https://img.shields.io/badge/NODE.JS-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/EXPRESS-000000?style=flat-square&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FASTAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Pandas](https://img.shields.io/badge/PANDAS-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NUMPY-013243?style=flat-square&logo=numpy&logoColor=white)
+
+**Databases & Backend:**
+
+![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/SUPABASE-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLALCHEMY-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
+
+**Tools & Platforms:**
+
+![Git](https://img.shields.io/badge/GIT-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GITHUB-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_CODE-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Vite](https://img.shields.io/badge/VITE-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Groq](https://img.shields.io/badge/GROQ-F55036?style=flat-square)
+![OpenRouter](https://img.shields.io/badge/OPENROUTER-6466F1?style=flat-square)
 
 ---
 
-### 📊 GitHub Stats
+###  Areas of Interest
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=OmParhad&show_icons=true&theme=radical&hide_border=true" alt="Om's GitHub Stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=OmParhad&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="150" />
-</p>
+- Artificial Intelligence & Machine Learning
+- Small Language Models and Efficient AI
+- Deep Learning and Neural Networks
+- Generative AI and LLM Applications
+- Full-Stack Development
+- Open Source and Research
 
 ---
 
-### 📫 How to reach me
-- **Website:** [omparhad.code.blog](https://omparhad.code.blog/)
-- **Portfolio:** [omparhad.github.io](https://omparhad.github.io/)
-- **Email:** [omparhad@proton.me](mailto:omparhad@proton.me)
-- **Peerlist:** [omparhad](https://peerlist.io/omparhad)
+###  GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=OmParhad&show_icons=true&theme=radical)
+
+![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=OmParhad&layout=compact&theme=radical)
